@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+<updates>
+	<update>
+		<name><![CDATA[ Phoca Cart Shipping PPL Plugin ]]></name>
+		<description><![CDATA[ Phoca Cart Shipping - Shipping PPL Plugin - shipping method for Phoca Cart component. ]]></description>
+		<element>shipping_ppl</element>
+		<folder>pcs</folder>
+		<type>plugin</type>
+		<version>6.1.0Beta</version>
+		<infourl title="Phoca Cart Shipping PPL Plugin 6.1.0Beta">https://www.phoca.cz/</infourl>
+		<downloads>
+			<downloadurl type="full" format="zip">https://github.com/PhocaCz/PhocaCartShippingPplPlugin/releases/download/6.1.0Beta/plg_pcs_shipping_ppl_v6.1.0Beta.zip</downloadurl>
+		</downloads>
+		<sha512>76ab20226d869ebbd8cd8858387e28706278a107e21dc5cc29f512eb849cbd1585b46724cf1e2d5fbd448f1c1db737c5d717b92ba05698c0c5fbcccdda334d17</sha512>
+		<tags>
+			<tag>stable</tag>
+		</tags>
+		<maintainer><![CDATA[ Phoca.cz ]]></maintainer>
+		<maintainerurl>https://www.phoca.cz/</maintainerurl>
+		<section>Updates</section>
+		<targetplatform name="joomla" version="(5|6)\.*"/>
+		<client>site</client>
+	</update>
+</updates>

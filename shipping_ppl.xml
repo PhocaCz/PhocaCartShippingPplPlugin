@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="pcs" method="upgrade" version="6.0">
+	<name>plg_pcs_shipping_ppl</name>
+	<author>Jan Pavelka (www.phoca.cz)</author>
+	<creationDate>20/04/2026</creationDate>
+	<authorEmail></authorEmail>
+	<authorUrl>https://www.phoca.cz</authorUrl>
+	<copyright>Jan Pavelka</copyright>
+	<license>GNU/GPL</license>
+	<version>6.1.0Beta</version>
+	<description>PLG_PCS_SHIPPING_PPL_DESCRIPTION</description>
+	<projectName>PhocaCartShippingPplPlugin</projectName>
+
+	<media destination="plg_pcs_shipping_ppl" folder="media">
+		<folder>css</folder>
+		<folder>js</folder>
+	</media>
+
+	<files>
+		<folder>tmpl</folder>
+		<folder>helpers</folder>
+		<filename plugin="shipping_ppl">index.html</filename>
+		<filename plugin="shipping_ppl">shipping_ppl.php</filename>
+		<filename plugin="shipping_ppl">manifest.xml</filename>
+	</files>
+
+	<languages>
+		<language tag="en-GB">language/en-GB/en-GB.plg_pcs_shipping_ppl.ini</language>
+		<language tag="en-GB">language/en-GB/en-GB.plg_pcs_shipping_ppl.sys.ini</language>
+	</languages>
+
+	<administration>
+		<languages>
+			<language tag="en-GB">language/en-GB/en-GB.plg_pcs_shipping_ppl.ini</language>
+			<language tag="en-GB">language/en-GB/en-GB.plg_pcs_shipping_ppl.sys.ini</language>
+		</languages>
+	</administration>
+	<form>
+		<!-- addpath="/plugins/pcs/shipping_ppl/models/fields" -->
+		<fields name="params" addfieldpath="/administrator/components/com_phocacart/models/fields">
+			<fieldset name="shipping" group="pcs">
+
+				<!-- PPL widget language: cs or en -->
+				<field name="language" default="cs" type="list" label="PLG_PCS_SHIPPING_PPL_FIELD_LANGUAGE_LABEL" description="PLG_PCS_SHIPPING_PPL_FIELD_LANGUAGE_DESC">
+					<option value="cs">PLG_PCS_SHIPPING_PPL_LANGUAGE_CS</option>
+					<option value="en">PLG_PCS_SHIPPING_PPL_LANGUAGE_EN</option>
+				</field>
+
+				<!-- Default country shown in the PPL widget -->
+				<field name="country" default="cz" type="list" label="PLG_PCS_SHIPPING_PPL_FIELD_COUNTRY_LABEL" description="PLG_PCS_SHIPPING_PPL_FIELD_COUNTRY_DESC">
+					<option value="cz">PLG_PCS_SHIPPING_PPL_COUNTRY_CZ</option>
+					<option value="sk">PLG_PCS_SHIPPING_PPL_COUNTRY_SK</option>
+					<option value="pl">PLG_PCS_SHIPPING_PPL_COUNTRY_PL</option>
+					<option value="de">PLG_PCS_SHIPPING_PPL_COUNTRY_DE</option>
+				</field>
+
+				<!-- PPL initialfilters: e.g. "ParcelShop,CardPayment" -->
+				<field name="initial_filters" type="text" default="" label="PLG_PCS_SHIPPING_PPL_FIELD_INITIAL_FILTERS_LABEL" description="PLG_PCS_SHIPPING_PPL_FIELD_INITIAL_FILTERS_DESC"/>
+
+				<field name="display_opening_hours" default="0" type="list" label="PLG_PCS_SHIPPING_PPL_FIELD_SAVE_DISPLAY_OPENING_HOURS_LABEL" description="PLG_PCS_SHIPPING_PPL_FIELD_SAVE_DISPLAY_OPENING_HOURS_DESC">
+					<option value="0">PLG_PCS_SHIPPING_PPL_NO</option>
+					<option value="1">PLG_PCS_SHIPPING_PPL_YES</option>
+				</field>
+
+				<field name="sender_name" type="text" default="" label="PLG_PCS_SHIPPING_PPL_FIELD_SENDER_NAME_LABEL" description="PLG_PCS_SHIPPING_PPL_FIELD_SENDER_NAME_DESC"/>
+
+				<field name="payment_zero" type="PhocacartShippingParamsPayment" multiple="true" label="PLG_PCS_SHIPPING_PPL_FIELD_ZERO_PRICE_PAYMENT_LABEL" description="PLG_PCS_SHIPPING_PPL_FIELD_ZERO_PRICE_PAYMENT_DESC" layout="joomla.form.field.list-fancy-select" size="1"/>
+
+				<field name="status_zero" type="PhocacartShippingParamsOrderStatus" multiple="true" label="PLG_PCS_SHIPPING_PPL_FIELD_ZERO_PRICE_ORDER_STATUS_LABEL" description="PLG_PCS_SHIPPING_PPL_FIELD_ZERO_PRICE_ORDER_STATUS_DESC" layout="joomla.form.field.list-fancy-select" size="1"/>
+
+				<field name="save_changes" default="1" type="list" label="PLG_PCS_SHIPPING_PPL_FIELD_SAVE_CUSTOM_CHANGES_LABEL" description="PLG_PCS_SHIPPING_PPL_FIELD_SAVE_CUSTOM_CHANGES_DESC">
+					<option value="1">PLG_PCS_SHIPPING_PPL_YES</option>
+					<option value="0">PLG_PCS_SHIPPING_PPL_NO</option>
+				</field>
+
+				<field name="validate_pickup_point" default="1" type="list" label="PLG_PCS_SHIPPING_PPL_FIELD_VALIDATE_PICK_UP_POINT_LABEL" description="PLG_PCS_SHIPPING_PPL_FIELD_VALIDATE_PICK_UP_POINT_DESC">
+					<option value="1">PLG_PCS_SHIPPING_PPL_YES</option>
+					<option value="0">PLG_PCS_SHIPPING_PPL_NO</option>
+				</field>
+
+			</fieldset>
+		</fields>
+	</form>
+	
+
+	<updateservers>
+		<server type="extension" name="PLG_PCS_SHIPPING_PPL" priority="1"><![CDATA[https://raw.githubusercontent.com/PhocaCz/PhocaCartShippingPplPlugin/main/manifest.xml]]></server>
+	</updateservers>
+</extension>

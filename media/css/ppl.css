@@ -1,0 +1,72 @@
+/* Phoca Cart Shipping PPL - Plugin Styles */
+
+.ph-checkout-ppl-box {
+    margin-left: 1em;
+}
+
+/* "Select pickup point" button — PPL brand colour (#C8102E red) */
+.ph-checkout-ppl-box .btn.ph-btn-ppl-select-pickup-point {
+    background: #C8102E;
+    color: #fff;
+    margin: 0.25em 0;
+}
+
+.ph-checkout-ppl-box .btn.ph-btn-ppl-select-pickup-point:hover,
+.ph-checkout-ppl-box .btn.ph-btn-ppl-select-pickup-point:focus {
+    background: #a00d24;
+    color: #fff;
+}
+
+.ph-checkout-shipping-info-box.ph-checkout-ppl-info-box {
+    clear: both;
+    display: block;
+    margin: 0;
+    padding: 0;
+    padding-left: 0.25em;
+}
+
+.ph-checkout-ppl-info-name {
+    padding: 0.5em;
+}
+
+.ph-checkout-ppl-info-container {
+    margin-top: 0.5em;
+}
+
+.ph-checkout-ppl-info-label {
+    padding-top: 0;
+}
+
+.ph-checkout-ppl-info-opening-hours {
+    padding: 0.5em;
+    font-size: small;
+}
+
+.ph-checkout-ppl-info-opening-hours > div {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(5rem, 1fr));
+    grid-gap: 0.25rem;
+}
+
+/* PPL map container inside the modal
+ * The PPL widget requires a minimum of 320 × 550 px in the parent element.
+ * The modal-xl class already gives enough width; we ensure the height here.
+ */
+.ph-ppl-map-container,
+#ppl-parcelshop-map,
+[id^="ppl-parcelshop-map-"] {
+    width: 100%;
+    min-height: 580px;
+}
+
+/* Ensure the modal body itself is tall enough */
+.ph-ppl-modal .modal-body {
+    min-height: 600px;
+    padding: 0;
+}
+
+/* UIkit variant */
+.ph-ppl-modal .uk-modal-body {
+    min-height: 600px;
+    padding: 0;
+}
