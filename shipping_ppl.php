@@ -11,6 +11,7 @@ use Joomla\CMS\Factory;
 use Joomla\CMS\Language\Text;
 use Joomla\CMS\Plugin\CMSPlugin;
 use Joomla\CMS\Plugin\PluginHelper;
+use Joomla\Filter\InputFilter;
 use Joomla\Registry\Registry;
 
 defined('_JEXEC') or die;
@@ -154,13 +155,16 @@ class plgPCSShipping_Ppl extends CMSPlugin
 
         $pC = PhocacartUtils::getComponentParameters();
 
+        $filter = new InputFilter();
         $id      = (int)$item->id;
         $oParams = [];
         $oParams[$id]['fields']                = $this->getBranchFields();
         $oParams[$id]['validate_pickup_point'] = $item->params->get('validate_pickup_point', 1);
         $oParams[$id]['display_opening_hours'] = $item->params->get('display_opening_hours', 0);
         $oParams[$id]['language']              = $item->params->get('language', 'cs');
+        //$oParams[$id]['language']              = $filter->clean($oParams[$id]['language'], 'WORD');
         $oParams[$id]['country']               = $item->params->get('country', 'cz');
+        //$oParams[$id]['country']               = $filter->clean($oParams[$id]['country'], 'WORD');
         $oParams[$id]['initial_filters']       = $item->params->get('initial_filters', '');
         $oParams[$id]['theme']                 = $pC->get('theme', 'bs5');
 
