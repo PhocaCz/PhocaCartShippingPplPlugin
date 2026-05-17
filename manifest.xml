@@ -6,12 +6,12 @@
 		<element>shipping_ppl</element>
 		<folder>pcs</folder>
 		<type>plugin</type>
-		<version>6.1.0Beta2</version>
-		<infourl title="Phoca Cart Shipping PPL Plugin 6.1.0Beta2">https://www.phoca.cz/</infourl>
+		<version>6.1.0</version>
+		<infourl title="Phoca Cart Shipping PPL Plugin 6.1.0">https://www.phoca.cz/</infourl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://github.com/PhocaCz/PhocaCartShippingPplPlugin/releases/download/6.1.0Beta2/plg_pcs_shipping_ppl_v6.1.0Beta2.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://github.com/PhocaCz/PhocaCartShippingPplPlugin/releases/download/6.1.0/plg_pcs_shipping_ppl_v6.1.0.zip</downloadurl>
 		</downloads>
-		<sha512>88060291d82f5940aa7e1d9615c8ad17a4527af7479a8b74fff503a7c8a55291a9858ee0a1d50a89f2bbebfc821ba2d17ba67d58f62f7a80366e4bbcc2a06601</sha512>
+		<sha512>621d0d5e1562dcdd1ed8d882991ec206af6c6a2bd515216493f50e483bdcb3643c33233d13fb317e04f5a44a6f9e7839353745279ad58f13a4d1693234c6d141</sha512>
 		<tags>
 			<tag>stable</tag>
 		</tags>
